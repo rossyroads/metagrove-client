@@ -51,7 +51,7 @@ const config = {
             {
                 context: ['/api'],
                 target: process.env.metagrove_BACKEND_URL,
-                secure: false,
+                secure: true,
                 changeOrigin: true,
                 // pathRewrite: { '^/api': '' },
             },
