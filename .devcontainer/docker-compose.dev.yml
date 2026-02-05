@@ -13,8 +13,7 @@ services:
     # restart: always
     volumes:
       - ..:/workspace:cached
-      # - /home/rossy/.ssh:/home/vscode/.ssh
-      - /home/rossy/.ssh:/home/node/.ssh
+      - ${HOME}/.ssh:/home/node/.ssh
     # environment:
     #   - SPRING_PROFILES_ACTIVE=dev
     # Overrides default command so things don't shut down after the process ends.
